@@ -136,9 +136,9 @@ const dialogueStates = [
         ],
         exits: [
             {
-                text: "Perfect. Exactly 876 pixels.",
+                text: "Perfect. Exactly 876 pixels...",
                 when: { minWidth: 876, maxWidth: 876 },
-                holdMs: 2500
+                holdMs: 7500
             }
         ]
     },
@@ -146,7 +146,7 @@ const dialogueStates = [
         messages: [
             {
                 text: "please take a moment to breath",
-                exitAfterMs: 3000
+                exitAfterMs: 7000
             }
         ]
     },
